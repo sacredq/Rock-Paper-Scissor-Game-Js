@@ -1,0 +1,77 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body{
+    width: 100%; height: 100vh; position: relative;
+    background: #2d2a3d; color: #fff;
+}
+
+main{
+    padding-top: 4em;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: center;
+}
+
+.image-row{
+    display: flex; flex-direction: row;
+    align-items: center; gap: 20vw;
+    justify-content: center;
+    padding-top: 2em;
+}
+
+p{
+    font-weight: 400;
+}
+
+h3{
+    font-size: 1em; text-align: center;
+}
+
+img{
+    width: 10em; height: 10em; 
+    object-fit: contain
+}
+
+.game-info{
+    display: flex; flex-direction: row;
+    gap: 3rem; padding-top: 2em;
+}
+
+.score{
+    display: flex; gap: 4px;
+}
+
+.buttons{
+    display: flex; flex-direction: row;
+    gap: 10vw; padding-top: 4em;
+}
+
+button{
+    background: transparent; 
+    color: #fff; border: 1px solid #fff;
+    border-radius: 5px; padding: 1em 2em;
+    width: 150px; cursor: pointer; outline: none;
+    transition: all 0.3s;
+}
+
+button:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 5px 15px rgba(255, 255, 255, 0.3);
+}
+
+.resetClass{
+    display: flex; justify-content: flex-end;
+    position: absolute; right: 3%; top: 5%;
+}
+
+#reset{
+    padding: 0.8em 1.8em; width: 130px;
+}
+
+.draw-info{
+    display: flex; flex-direction: row;
+    align-items: center; gap: 12px;
+    padding-top: 24px; padding-left: 34px;
+}
+

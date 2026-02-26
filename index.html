@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Online Game</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main>
+            <div class = "resetClass">
+                <button id = "reset">Reset All</button>
+            </div>
+            <h3>CHOOSE AN OPTION</h3>
+            <div class = "image-row">
+                <img id = "comp_image" src = "images/compRock.png">
+                <img id = "player_image" src = "images/playerRock.png">
+            </div>
+
+            <div class = "game-info">
+                <p>COMPUTER</p>
+                <div class = "score">
+                    <P id = "comp_score">0</P>
+                    <span>/</span>
+                    <p id = "player_score">0</p>
+                </div>
+                <p>PLAYER</p>
+            </div>
+
+            <div class = "buttons">
+                <button id = "stone">STONE</button>
+                <button id = "paper">PAPER</button>
+                <button id = "scissors">SCISSORS</button>
+            </div>
+
+            <div class = "draw-info">
+                <p>DRAW: </p>
+                <p id = "draw">0</p>
+            </div>
+        </main>
+        <script src = "main.js"></script>
+    </body>
+</html>
